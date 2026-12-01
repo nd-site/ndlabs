@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduND by ND Labs - Bảng Tuần Hoàn Hóa Học (Z = 1-20)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #f0f9ff 100%);
+            min-height: 100vh;
+        }
+        .light-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(186, 230, 253, 0.6);
+            box-shadow: 0 10px 25px -5px rgba(14, 165, 233, 0.08), 0 8px 10px -6px rgba(14, 165, 233, 0.05);
+        }
+        .light-btn {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            transition: all 0.2s ease;
+            color: #1e293b;
+        }
+        .light-btn:hover:not(:disabled) {
+            background: #f1f5f9;
+            border-color: #0284c7;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.15);
+        }
+        .light-btn:active:not(:disabled) {
+            transform: translateY(0);
+        }
+        .correct-anim {
+            animation: bounceGreen 0.4s ease;
+        }
+        .wrong-anim {
+            animation: shakeRed 0.4s ease;
+        }
+        @keyframes bounceGreen {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        @keyframes shakeRed {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 flex flex-col justify-between items-center min-h-screen p-4 sm:p-6">
+
+    <!-- Header / Navbar -->
+    <header class="w-full max-w-2xl flex justify-between items-center py-3 px-4 light-card rounded-2xl mb-4">
+        <div class="flex items-center gap-3">
+            <img src="https://nd-site.github.io/assets/images/logo.png" alt="ND Labs Logo" class="w-10 h-10 object-contain rounded-xl" onerror="this.src='https://placehold.co/40x40/0284c7/ffffff?text=ND'">
+            <div>
+                <h1 class="font-extrabold text-lg sm:text-xl tracking-tight text-sky-900">
+                    EduND <span class="text-xs font-bold text-sky-600 bg-sky-100 px-2 py-0.5 rounded-full border border-sky-200 ml-1">by ND Labs</span>
+                </h1>
+                <p class="text-xs text-slate-500">Học kí hiệu nguyên tố Hóa Học (Z = 1-20)</p>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <button id="sound-btn" onclick="toggleSound()" class="w-10 h-10 rounded-xl light-btn flex items-center justify-center text-slate-600 hover:text-sky-600">
+                <i id="sound-icon" class="fa-solid fa-volume-high"></i>
+            </button>
+            <button onclick="showCheatSheet()" class="w-10 h-10 rounded-xl light-btn flex items-center justify-center text-slate-600 hover:text-sky-600" title="Bảng tra cứu">
+                <i class="fa-solid fa-book-open"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Game Container -->
+    <main class="w-full max-w-2xl flex-1 flex flex-col justify-center items-center my-auto">
+        
+        <!-- Start Screen -->
+        <div id="start-screen" class="w-full light-card rounded-3xl p-6 sm:p-8 text-center flex flex-col items-center">
+            <div class="w-20 h-20 rounded-3xl bg-sky-100 border border-sky-200 flex items-center justify-center mb-5 shadow-sm">
+                <img src="https://nd-site.github.io/assets/images/logo.png" alt="ND Labs Logo" class="w-12 h-12 object-contain" onerror="this.src='https://placehold.co/48x48/0284c7/ffffff?text=ND'">
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Thử Thách Nguyên Tố</h2>
+            <p class="text-slate-600 text-sm sm:text-base max-w-md mb-6 leading-relaxed">
+                Nhìn số hiệu nguyên tử (Z từ 1 đến 20) và chọn nhanh ký hiệu hóa học tương ứng.
+            </p>
+
+            <!-- Mode Selector -->
+            <div class="w-full max-w-xs mb-6">
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Chế độ chơi</label>
+                <div class="grid grid-cols-2 gap-1 p-1 bg-slate-200/70 rounded-xl border border-slate-300/60">
+                    <button id="mode-20" onclick="setMode(20)" class="py-2 text-xs font-bold rounded-lg bg-sky-600 text-white shadow-sm transition">20 Câu</button>
+                    <button id="mode-endless" onclick="setMode('endless')" class="py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition">Vô tận (60s)</button>
+                </div>
+            </div>
+
+            <!-- Best Score Stat -->
+            <div class="flex gap-4 mb-8 text-center">
+                <div class="px-5 py-2.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <p class="text-xs font-medium text-slate-500">Điểm cao nhất</p>
+                    <p id="best-score" class="text-xl font-extrabold text-amber-500">0</p>
+                </div>
+                <div class="px-5 py-2.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <p class="text-xs font-medium text-slate-500">Thời gian tốt nhất</p>
+                    <p id="best-time" class="text-xl font-extrabold text-sky-600">--s</p>
+                </div>
+            </div>
+
+            <button onclick="startGame()" class="w-full sm:w-64 py-4 rounded-2xl bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-lg shadow-md hover:shadow-lg active:scale-95 transition">
+                BẮT ĐẦU NGAY <i class="fa-solid fa-play ml-2"></i>
+            </button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="w-full light-card rounded-3xl p-6 sm:p-8 hidden flex-col">
+            <!-- Game Top Bar -->
+            <div class="flex justify-between items-center mb-4 text-sm font-semibold text-slate-600">
+                <div class="flex items-center gap-2">
+                    <span id="progress-text" class="px-3 py-1 rounded-full bg-sky-100 text-sky-800 border border-sky-200 font-bold">
+                        Câu 1 / 20
+                    </span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="flex items-center gap-1.5 text-amber-500">
+                        <i class="fa-solid fa-star"></i>
+                        <span id="score-val" class="font-bold">0</span>
+                    </div>
+                    <div class="flex items-center gap-1.5 text-sky-600">
+                        <i class="fa-solid fa-stopwatch"></i>
+                        <span id="timer-val" class="font-bold">0.0s</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full bg-slate-200 h-2 rounded-full mb-8 overflow-hidden">
+                <div id="progress-bar" class="bg-sky-600 h-full w-0 transition-all duration-300"></div>
+            </div>
+
+            <!-- Main Question Area -->
+            <div class="flex flex-col items-center mb-8">
+                <span class="text-xs font-bold text-sky-700 uppercase tracking-widest mb-3">Số Hiệu Nguyên Tử (Z)</span>
+                
+                <!-- Display Card (Hidden name text) -->
+                <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl bg-white border border-sky-200 flex items-center justify-center shadow-md mb-3">
+                    <span id="atomic-number" class="text-6xl sm:text-7xl font-black text-sky-900">
+                        1
+                    </span>
+                </div>
+                <p class="text-xs text-slate-500 font-medium">Chọn kí hiệu hóa học đúng bên dưới</p>
+            </div>
+
+            <!-- Options Grid -->
+            <div id="options-grid" class="grid grid-cols-2 gap-3 sm:gap-4 w-full">
+                <!-- Buttons injected via JS -->
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="w-full light-card rounded-3xl p-6 sm:p-8 text-center hidden flex-col items-center">
+            <div id="result-icon" class="w-20 h-20 rounded-3xl bg-amber-100 border border-amber-200 flex items-center justify-center text-4xl mb-4 shadow-sm">
+                🏆
+            </div>
+            <h2 id="result-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">Xuất sắc!</h2>
+            <p id="result-desc" class="text-slate-600 text-sm mb-6">Bạn đã hoàn thành bài kiểm tra nguyên tố.</p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 w-full mb-6">
+                <div class="p-3 sm:p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <p class="text-xs text-slate-500 font-medium mb-1">Tổng điểm</p>
+                    <p id="final-score" class="text-xl sm:text-2xl font-black text-amber-500">0</p>
+                </div>
+                <div class="p-3 sm:p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <p class="text-xs text-slate-500 font-medium mb-1">Chính xác</p>
+                    <p id="final-accuracy" class="text-xl sm:text-2xl font-black text-emerald-600">0%</p>
+                </div>
+                <div class="col-span-2 sm:col-span-1 p-3 sm:p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+                    <p class="text-xs text-slate-500 font-medium mb-1">Thời gian</p>
+                    <p id="final-time" class="text-xl sm:text-2xl font-black text-sky-600">0s</p>
+                </div>
+            </div>
+
+            <div class="flex gap-3 w-full">
+                <button onclick="startGame()" class="flex-1 py-3.5 rounded-xl bg-sky-600 hover:bg-sky-700 font-bold text-white shadow-md active:scale-95 transition">
+                    Chơi lại <i class="fa-solid fa-rotate-right ml-1"></i>
+                </button>
+                <button onclick="showCheatSheet()" class="px-5 py-3.5 rounded-xl light-btn font-bold text-slate-700">
+                    Tra cứu <i class="fa-solid fa-book-open ml-1"></i>
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modal Sheet: Periodic Table 1-20 -->
+    <div id="cheat-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+        <div class="bg-white w-full max-w-xl max-h-[85vh] rounded-3xl p-6 flex flex-col border border-slate-200 shadow-2xl">
+            <div class="flex justify-between items-center mb-4 pb-3 border-b border-slate-200">
+                <h3 class="text-lg font-bold flex items-center gap-2 text-sky-900">
+                    <i class="fa-solid fa-table-cells text-sky-600"></i> Bảng Tra Cứu (Z = 1 đến 20)
+                </h3>
+                <button onclick="closeCheatSheet()" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div id="cheat-list" class="overflow-y-auto pr-2 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                <!-- Injected via JS -->
+            </div>
+
+            <button onclick="closeCheatSheet()" class="mt-4 w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 text-sm">
+                Đóng
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-3 text-xs text-slate-500 font-medium">
+        EduND by ND Labs • Hóa Học Lớp 8 - 10 (Z=1 đến Z=20)
+    </footer>
+
+    <!-- Logic Script -->
+    <script>
+        // Data for 20 elements
+        const elements = [
+            { z: 1, symbol: "H", name: "Hidrô (Hydrogen)", mass: 1.008 },
+            { z: 2, symbol: "He", name: "Hêli (Helium)", mass: 4.003 },
+            { z: 3, symbol: "Li", name: "Liti (Lithium)", mass: 6.941 },
+            { z: 4, symbol: "Be", name: "Bêri (Beryllium)", mass: 9.012 },
+            { z: 5, symbol: "B", name: "Bo (Boron)", mass: 10.81 },
+            { z: 6, symbol: "C", name: "Cacbon (Carbon)", mass: 12.01 },
+            { z: 7, symbol: "N", name: "Nitơ (Nitrogen)", mass: 14.01 },
+            { z: 8, symbol: "O", name: "Oxi (Oxygen)", mass: 16.00 },
+            { z: 9, symbol: "F", name: "Clo (Fluorine)", mass: 19.00 },
+            { z: 10, symbol: "Ne", name: "Neon", mass: 20.18 },
+            { z: 11, symbol: "Na", name: "Natri (Sodium)", mass: 22.99 },
+            { z: 12, symbol: "Mg", name: "Magiê (Magnesium)", mass: 24.31 },
+            { z: 13, symbol: "Al", name: "Nhôm (Aluminium)", mass: 26.98 },
+            { z: 14, symbol: "Si", name: "Silic (Silicon)", mass: 28.09 },
+            { z: 15, symbol: "P", name: "Phốtpho (Phosphorus)", mass: 30.97 },
+            { z: 16, symbol: "S", name: "Lưu huỳnh (Sulfur)", mass: 32.06 },
+            { z: 17, symbol: "Cl", name: "Clo (Chlorine)", mass: 35.45 },
+            { z: 18, symbol: "Ar", name: "Argon", mass: 39.95 },
+            { z: 19, symbol: "K", name: "Kali (Potassium)", mass: 39.10 },
+            { z: 20, symbol: "Ca", name: "Canxi (Calcium)", mass: 40.08 }
+        ];
+
+        // State Variables
+        let currentMode = 20;
+        let questionList = [];
+        let currentIndex = 0;
+        let score = 0;
+        let totalQuestions = 20;
+        let correctAnswersCount = 0;
+        
+        let timerInterval = null;
+        let startTime = 0;
+        let elapsedTime = 0;
+        let soundEnabled = true;
+
+        // Audio Effects (Web Audio API synth)
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        
+        function playSound(type) {
+            if (!soundEnabled) return;
+            try {
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+                
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                if (type === 'correct') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(523.25, audioCtx.currentTime); // C5
+                    osc.frequency.exponentialRampToValueAtTime(659.25, audioCtx.currentTime + 0.1); // E5
+                    gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.25);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.25);
+                } else if (type === 'wrong') {
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(180, audioCtx.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(110, audioCtx.currentTime + 0.2);
+                    gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.2);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.2);
+                } else if (type === 'win') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(440, audioCtx.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(880, audioCtx.currentTime + 0.4);
+                    gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.4);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.4);
+                }
+            } catch (e) {
+                console.log("Audio play error", e);
+            }
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            const icon = document.getElementById('sound-icon');
+            if (soundEnabled) {
+                icon.className = 'fa-solid fa-volume-high';
+            } else {
+                icon.className = 'fa-solid fa-volume-xmark text-red-500';
+            }
+        }
+
+        function setMode(mode) {
+            currentMode = mode;
+            const btn20 = document.getElementById('mode-20');
+            const btnEndless = document.getElementById('mode-endless');
+
+            if (mode === 20) {
+                btn20.className = "py-2 text-xs font-bold rounded-lg bg-sky-600 text-white shadow-sm transition";
+                btnEndless.className = "py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition";
+            } else {
+                btnEndless.className = "py-2 text-xs font-bold rounded-lg bg-sky-600 text-white shadow-sm transition";
+                btn20.className = "py-2 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition";
+            }
+        }
+
+        function startGame() {
+            document.getElementById('start-screen').classList.add('hidden');
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('quiz-screen').classList.remove('hidden');
+            document.getElementById('quiz-screen').classList.add('flex');
+
+            score = 0;
+            currentIndex = 0;
+            correctAnswersCount = 0;
+            document.getElementById('score-val').innerText = score;
+
+            if (currentMode === 20) {
+                questionList = [...elements].sort(() => Math.random() - 0.5);
+                totalQuestions = 20;
+            } else {
+                questionList = getRandomEndlessQueue(20);
+                totalQuestions = '∞';
+            }
+
+            startTime = Date.now();
+            clearInterval(timerInterval);
+            
+            if (currentMode === 'endless') {
+                let timeLeft = 60;
+                document.getElementById('timer-val').innerText = timeLeft + 's';
+                timerInterval = setInterval(() => {
+                    timeLeft--;
+                    document.getElementById('timer-val').innerText = timeLeft + 's';
+                    if (timeLeft <= 0) {
+                        clearInterval(timerInterval);
+                        endGame();
+                    }
+                }, 1000);
+            } else {
+                timerInterval = setInterval(() => {
+                    elapsedTime = ((Date.now() - startTime) / 1000).toFixed(1);
+                    document.getElementById('timer-val').innerText = elapsedTime + 's';
+                }, 100);
+            }
+
+            loadQuestion();
+        }
+
+        function getRandomEndlessQueue(count) {
+            let list = [];
+            for (let i = 0; i < count; i++) {
+                list.push(elements[Math.floor(Math.random() * elements.length)]);
+            }
+            return list;
+        }
+
+        function loadQuestion() {
+            if (currentMode === 20 && currentIndex >= 20) {
+                endGame();
+                return;
+            }
+
+            if (currentMode === 'endless' && currentIndex >= questionList.length - 2) {
+                questionList = questionList.concat(getRandomEndlessQueue(10));
+            }
+
+            const currentElem = questionList[currentIndex];
+            
+            // UI Updates
+            document.getElementById('atomic-number').innerText = currentElem.z;
+            
+            if (currentMode === 20) {
+                document.getElementById('progress-text').innerText = `Câu ${currentIndex + 1} / ${totalQuestions}`;
+                const pct = ((currentIndex) / 20) * 100;
+                document.getElementById('progress-bar').style.width = `${pct}%`;
+            } else {
+                document.getElementById('progress-text').innerText = `Câu ${currentIndex + 1}`;
+                document.getElementById('progress-bar').style.width = `100%`;
+            }
+
+            // Option Choices
+            const options = generateOptions(currentElem);
+            const grid = document.getElementById('options-grid');
+            grid.innerHTML = '';
+
+            options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = 'light-btn py-4 sm:py-5 px-4 rounded-2xl text-xl sm:text-2xl font-black tracking-wider flex items-center justify-center active:scale-95 transition-all shadow-sm';
+                btn.innerHTML = `<span>${opt.symbol}</span>`;
+                btn.onclick = () => handleAnswer(opt.symbol, currentElem.symbol, btn);
+                grid.appendChild(btn);
+            });
+        }
+
+        function generateOptions(correctElem) {
+            let options = [correctElem];
+            let wrongPool = elements.filter(e => e.z !== correctElem.z);
+            
+            wrongPool.sort(() => Math.random() - 0.5);
+            for (let i = 0; i < 3; i++) {
+                options.push(wrongPool[i]);
+            }
+
+            return options.sort(() => Math.random() - 0.5);
+        }
+
+        function handleAnswer(selectedSymbol, correctSymbol, buttonEl) {
+            const buttons = document.querySelectorAll('#options-grid button');
+            buttons.forEach(b => b.disabled = true);
+
+            if (selectedSymbol === correctSymbol) {
+                playSound('correct');
+                buttonEl.className = 'py-4 sm:py-5 px-4 rounded-2xl text-xl sm:text-2xl font-black tracking-wider flex items-center justify-center bg-emerald-600 text-white border-emerald-600 correct-anim shadow-md';
+                
+                score += 10;
+                correctAnswersCount++;
+                document.getElementById('score-val').innerText = score;
+            } else {
+                playSound('wrong');
+                buttonEl.className = 'py-4 sm:py-5 px-4 rounded-2xl text-xl sm:text-2xl font-black tracking-wider flex items-center justify-center bg-rose-600 text-white border-rose-600 wrong-anim shadow-md';
+
+                buttons.forEach(b => {
+                    if (b.innerText.trim() === correctSymbol) {
+                        b.className = 'py-4 sm:py-5 px-4 rounded-2xl text-xl sm:text-2xl font-black tracking-wider flex items-center justify-center bg-emerald-500 text-white border-emerald-500 shadow-md';
+                    }
+                });
+            }
+
+            setTimeout(() => {
+                currentIndex++;
+                loadQuestion();
+            }, 600);
+        }
+
+        function endGame() {
+            clearInterval(timerInterval);
+            playSound('win');
+
+            document.getElementById('quiz-screen').classList.add('hidden');
+            document.getElementById('result-screen').classList.remove('hidden');
+            document.getElementById('result-screen').classList.add('flex');
+
+            const totalPlayed = currentIndex;
+            const accuracy = totalPlayed > 0 ? Math.round((correctAnswersCount / totalPlayed) * 100) : 0;
+            const timeSpent = currentMode === 20 ? elapsedTime : 60;
+
+            document.getElementById('final-score').innerText = score;
+            document.getElementById('final-accuracy').innerText = `${accuracy}%`;
+            document.getElementById('final-time').innerText = `${timeSpent}s`;
+
+            const storedBestScore = localStorage.getItem('edund_chem_best_score') || 0;
+            const storedBestTime = localStorage.getItem('edund_chem_best_time') || 999;
+
+            if (score > storedBestScore) {
+                localStorage.setItem('edund_chem_best_score', score);
+            }
+            if (currentMode === 20 && accuracy === 100 && parseFloat(timeSpent) < parseFloat(storedBestTime)) {
+                localStorage.setItem('edund_chem_best_time', timeSpent);
+            }
+
+            updateBestScores();
+
+            if (accuracy >= 80) {
+                confetti({
+                    particleCount: 100,
+                    spread: 70,
+                    origin: { y: 0.6 }
+                });
+            }
+        }
+
+        function updateBestScores() {
+            const bestScore = localStorage.getItem('edund_chem_best_score') || 0;
+            const bestTime = localStorage.getItem('edund_chem_best_time');
+            document.getElementById('best-score').innerText = bestScore;
+            document.getElementById('best-time').innerText = bestTime ? `${bestTime}s` : '--s';
+        }
+
+        function showCheatSheet() {
+            const container = document.getElementById('cheat-list');
+            container.innerHTML = '';
+
+            elements.forEach(el => {
+                const item = document.createElement('div');
+                item.className = 'p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between';
+                item.innerHTML = `
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-7 h-7 rounded-lg bg-sky-100 text-sky-800 font-bold flex items-center justify-center text-xs">
+                            ${el.z}
+                        </span>
+                        <div>
+                            <p class="font-bold text-slate-800 text-sm">${el.symbol}</p>
+                            <p class="text-slate-500 text-[11px]">${el.name}</p>
+                        </div>
+                    </div>
+                    <span class="text-slate-400 font-mono text-[10px]">M: ${el.mass}</span>
+                `;
+                container.appendChild(item);
+            });
+
+            document.getElementById('cheat-modal').classList.remove('hidden');
+            document.getElementById('cheat-modal').classList.add('flex');
+        }
+
+        function closeCheatSheet() {
+            document.getElementById('cheat-modal').classList.add('hidden');
+            document.getElementById('cheat-modal').classList.remove('flex');
+        }
+
+        window.onload = function() {
+            updateBestScores();
+        }
+    </script>
+</body>
+</html>
