@@ -38,9 +38,9 @@ const ndLinks = [
     },
 
     {
-        title: "EduSpace",
+        title: "EduND by ND Labs",
         description: "Hệ sinh thái giáo dục số dành cho học sinh Việt Nam.",
-        url: "https://ndsite.web.app/eduspace",
+        url: "https://ndsite.web.app/edu",
         image: "https://ndsite.web.app/assets/images/logo.png",
 
         color: "#E8F4FF",
@@ -312,6 +312,19 @@ const ndLinks = [
         iconColor: "#0075F1",
         iconTextColor: "#FFFFFF",
 
+        newTab: true
+    },
+    
+    {
+        title: "BTHHH Z = 1 -> 20 - EduND",
+        description: "Kiểm tra BTHHH số hiệu nguyên tử tùe 1 -> 20 | EduND by ND Labs.",
+        url: "https://nd-site.github.io/ndlabs/edu/hoahoc/BTHHH/1->20",
+        image: "https://ndsite.web.app/assets/images/logo.png",
+        color: "#FFEAF1",
+        textColor: "#F00000",
+        mutedColor: "#668096",
+        iconColor: "#F00000",
+        iconTextColor: "#FFFFFF",
         newTab: true
     },
 ];
