@@ -1,0 +1,610 @@
+[
+{
+"word": "goal",
+"ipa": "/ɡəʊl/",
+"pos": "n",
+"meaning": "mục tiêu, mục đích",
+"usage": "Dùng để chỉ mục đích hoặc kết quả mà một cá nhân hay tổ chức cố gắng đạt được.",
+"example": "Our main goal is to promote cultural exchange among ASEAN youth."
+},
+{
+"word": "aim",
+"ipa": "/eɪm/",
+"pos": "n",
+"meaning": "mục tiêu, ý định",
+"usage": "Thường dùng để nói về kết quả mong muốn của một kế hoạch hoặc hành động.",
+"example": "The program's aim is to build leadership skills."
+},
+{
+"word": "target",
+"ipa": "/ˈtɑːɡɪt/",
+"pos": "n",
+"meaning": "mục tiêu (cần đạt tới)",
+"usage": "Chỉ chỉ tiêu hoặc mục tiêu cụ thể bằng con số, mốc thời gian hoặc kết quả đo lường được.",
+"example": "We set a target to recruit fifty volunteers this month."
+},
+{
+"word": "purpose",
+"ipa": "/ˈpɜːpəs/",
+"pos": "n",
+"meaning": "mục đích, lý do",
+"usage": "Chỉ lý do tồn tại hoặc mục đích thực hiện một công việc nào đó.",
+"example": "The purpose of the meeting is to discuss environmental issues."
+},
+{
+"word": "objective",
+"ipa": "/əbˈdʒek.tɪv/",
+"pos": "n",
+"meaning": "mục tiêu học thuật/công việc",
+"usage": "Dùng trong văn phong trang trọng hoặc báo cáo để chỉ mục tiêu đề ra.",
+"example": "The key objective is to improve infrastructure in rural areas."
+},
+{
+"word": "theme",
+"ipa": "/θiːm/",
+"pos": "n",
+"meaning": "chủ đề chính",
+"usage": "Dùng để chỉ ý tưởng hoặc đề tài xuyên suốt một sự kiện, bài phát biểu hay tác phẩm.",
+"example": "The theme of the conference is sustainable development."
+},
+{
+"word": "topic",
+"ipa": "/ˈtɒp.ɪk/",
+"pos": "n",
+"meaning": "chủ đề, đề tài",
+"usage": "Từ phổ thông dùng để chỉ chủ đề thảo luận, học tập hoặc viết lách.",
+"example": "We discussed the topic of gender equality in class."
+},
+{
+"word": "select",
+"ipa": "/sɪˈlekt/",
+"pos": "v",
+"meaning": "lựa chọn, tuyển chọn",
+"usage": "Thường dùng khi chọn lựa kỹ lưỡng từ một nhóm người hoặc vật.",
+"example": "Judges will select the best candidate for the scholarship."
+},
+{
+"word": "choose",
+"ipa": "/tʃuːz/",
+"pos": "v",
+"meaning": "chọn",
+"usage": "Động từ thông dụng chỉ việc quyết định lấy hoặc chọn một trong nhiều phương án.",
+"example": "You can choose any topic you are interested in."
+},
+{
+"word": "opt",
+"ipa": "/ɒpt/",
+"pos": "v",
+"meaning": "lựa chọn, chọn lựa",
+"usage": "Thường đi với giới từ 'for' hoặc động từ nguyên mẫu 'to', mang ý nghĩa đưa ra sự lựa chọn.",
+"example": "Many students opt to study abroad after graduation."
+},
+{
+"word": "volunteer",
+"ipa": "/ˌvɒl.ənˈtɪər/",
+"pos": "v",
+"meaning": "tình nguyện, tự nguyện làm",
+"usage": "Dùng khi ai đó tự nguyện đóng góp thời gian hoặc công sức mà không yêu cầu thù lao.",
+"example": "She decided to volunteer at the local community center."
+},
+{
+"word": "volunteer",
+"ipa": "/ˌvɒl.ənˈtɪər/",
+"pos": "n",
+"meaning": "tình nguyện viên",
+"usage": "Danh từ chỉ người tham gia các hoạt động tình nguyện.",
+"example": "More than one hundred volunteers joined the beach clean-up."
+},
+{
+"word": "voluntary",
+"ipa": "/ˈvɒl.ən.tər.i/",
+"pos": "adj",
+"meaning": "tự nguyện, mang tính tình nguyện",
+"usage": "Miêu tả hành động hoặc công việc được thực hiện do tự nguyện, không bị bắt buộc.",
+"example": "Participation in this project is completely voluntary."
+},
+{
+"word": "qualification",
+"ipa": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+"pos": "n",
+"meaning": "trình độ chuyên môn, bằng cấp",
+"usage": "Chỉ phẩm chất, kỹ năng hoặc bằng cấp đạt được để đáp ứng điều kiện công việc.",
+"example": "Do you have the necessary qualifications for this job?"
+},
+{
+"word": "qualified",
+"ipa": "/ˈkwɒl.ɪ.faɪd/",
+"pos": "adj",
+"meaning": "đủ trình độ, đủ tiêu chuẩn",
+"usage": "Đi với 'for' hoặc 'to do something', thể hiện một người có đủ năng lực/bằng cấp.",
+"example": "She is fully qualified for the position of team leader."
+},
+{
+"word": "be qualified for",
+"ipa": "/biː ˈkwɒl.ɪ.faɪd fɔːr/",
+"pos": "v",
+"meaning": "đủ trình độ / tiêu chuẩn cho",
+"usage": "Cụm động từ diễn tả việc đạt đủ các yêu cầu chuyên môn hoặc bằng cấp.",
+"example": "Applicants must be qualified for the youth exchange program."
+},
+{
+"word": "relate to",
+"ipa": "/rɪˈleɪt tuː/",
+"pos": "v",
+"meaning": "liên quan đến",
+"usage": "Cụm động từ dùng để kết nối mối liên hệ giữa các sự vật, hiện tượng hoặc chủ đề.",
+"example": "The questions relate to current social issues in ASEAN."
+},
+{
+"word": "be keen on",
+"ipa": "/biː kiːn ɒn/",
+"pos": "adj",
+"meaning": "thích / say mê",
+"usage": "Cụm tính từ thể hiện niềm say mê hoặc sự thích thú đối với một hoạt động.",
+"example": "Many young people are keen on volunteering nowadays."
+},
+{
+"word": "interested in",
+"ipa": "/ˈɪn.trəs.tɪd ɪn/",
+"pos": "adj",
+"meaning": "quan tâm, có hứng thú với",
+"usage": "Dùng để diễn tả sự quan tâm hoặc muốn tìm hiểu về điều gì đó.",
+"example": "She is interested in joining the ASEAN Youth Volunteer Programme."
+},
+{
+"word": "participate in",
+"ipa": "/pɑːˈtɪs.ɪ.peɪt ɪn/",
+"pos": "v",
+"meaning": "tham gia vào",
+"usage": "Động từ trang trọng dùng trong giao tiếp học thuật và công việc để chỉ việc đóng góp/tham gia.",
+"example": "Students are encouraged to participate in community activities."
+},
+{
+"word": "take part in",
+"ipa": "/teɪk pɑːt ɪn/",
+"pos": "v",
+"meaning": "tham gia",
+"usage": "Cụm động từ phổ biến tương đương với 'participate in'.",
+"example": "They took part in a workshop on leadership skills."
+},
+{
+"word": "participation",
+"ipa": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+"pos": "n",
+"meaning": "sự tham gia",
+"usage": "Danh từ chỉ hành động hoặc mức độ đóng góp, có mặt trong một sự kiện.",
+"example": "Active participation is essential for the success of the workshop."
+},
+{
+"word": "participant",
+"ipa": "/pɑːˈtɪs.ɪ.pənt/",
+"pos": "n",
+"meaning": "người tham gia",
+"usage": "Danh từ chỉ cá nhân tham gia vào một hội thảo, cuộc thi hoặc chương trình.",
+"example": "Each participant will receive a certificate after the course."
+},
+{
+"word": "apply",
+"ipa": "/əˈplaɪ/",
+"pos": "v",
+"meaning": "nộp đơn xin, ứng tuyển",
+"usage": "Dùng khi gửi hồ sơ/đơn để xin việc, xin học bổng hoặc tham gia chương trình.",
+"example": "You can apply online for the volunteer program."
+},
+{
+"word": "apply for",
+"ipa": "/əˈplaɪ fɔːr/",
+"pos": "v",
+"meaning": "nộp đơn xin cái gì (công việc, học bổng)",
+"usage": "Cụm động từ chỉ đối tượng mà bạn đang nộp đơn hướng tới (job, scholarship, etc.).",
+"example": "She decided to apply for a scholarship to study abroad."
+},
+{
+"word": "apply to",
+"ipa": "/əˈplaɪ tuː/",
+"pos": "v",
+"meaning": "nộp đơn cho ai / ở đâu",
+"usage": "Cụm động từ chỉ nơi chốn hoặc tổ chức mà bạn nộp đơn đến.",
+"example": "He applied to three top universities in the country."
+},
+{
+"word": "application",
+"ipa": "/ˌæp.lɪˈkeɪ.ʃən/",
+"pos": "n",
+"meaning": "đơn xin, sự ứng dụng",
+"usage": "Danh từ chỉ tờ đơn nộp ứng tuyển hoặc sự ứng dụng lý thuyết/công nghệ vào thực tế.",
+"example": "Please submit your job application before the deadline."
+},
+{
+"word": "reply to",
+"ipa": "/rɪˈplaɪ tuː/",
+"pos": "v",
+"meaning": "trả lời, phản hồi",
+"usage": "Cụm động từ chỉ việc phản hồi lại thư từ, tin nhắn hoặc câu hỏi.",
+"example": "They will reply to your email within two working days."
+},
+{
+"word": "cover",
+"ipa": "/ˈkʌv.ər/",
+"pos": "v",
+"meaning": "bao phủ, trang trải, đề cập đến",
+"usage": "Dùng để chỉ việc che phủ, bao gồm các chủ đề hoặc chi trả chi phí.",
+"example": "The course will cover essential communication skills."
+},
+{
+"word": "promote",
+"ipa": "/prəˈməʊt/",
+"pos": "v",
+"meaning": "thúc đẩy, quảng bá, thăng tiến",
+"usage": "Dùng để diễn tả việc khuyến khích phát triển, quảng cáo sản phẩm hoặc nâng ngạch công việc.",
+"example": "The event aims to promote regional cooperation."
+},
+{
+"word": "propose",
+"ipa": "/prəˈpəʊz/",
+"pos": "v",
+"meaning": "đề xuất, kiến nghị",
+"usage": "Dùng khi đưa ra kế hoạch hoặc ý tưởng để người khác xem xét và chấp thuận.",
+"example": "We propose building a new green park in the urban area."
+},
+{
+"word": "suggest",
+"ipa": "/səˈdʒest/",
+"pos": "v",
+"meaning": "gợi ý, đề nghị",
+"usage": "Động từ dùng để nêu ý kiến hoặc giải pháp cho ai đó tham khảo.",
+"example": "I suggest starting the meeting ten minutes earlier."
+},
+{
+"word": "proposal",
+"ipa": "/prəˈpəʊ.zəl/",
+"pos": "n",
+"meaning": "sự đề xuất, bản đề án",
+"usage": "Danh từ chỉ văn bản hoặc ý tưởng đề xuất chính thức.",
+"example": "The manager accepted our proposal for environmental protection."
+},
+{
+"word": "make sure",
+"ipa": "/meɪk ʃɔːr/",
+"pos": "v",
+"meaning": "đảm bảo, kiểm tra chắc chắn",
+"usage": "Cụm động từ dùng trong giao tiếp hàng ngày để nhấn mạnh việc xác minh sự thật.",
+"example": "Make sure you double-check all information before submitting."
+},
+{
+"word": "depend on",
+"ipa": "/dɪˈpend ɒn/",
+"pos": "v",
+"meaning": "phụ thuộc vào, dựa vào",
+"usage": "Cụm động từ chỉ sự phụ thuộc yếu tố này vào yếu tố khác.",
+"example": "Our decision will depend on the survey results."
+},
+{
+"word": "find out",
+"ipa": "/faɪnd aʊt/",
+"pos": "v",
+"meaning": "tìm ra, khám phá ra",
+"usage": "Cụm động từ chỉ việc phát hiện ra thông tin mới sau khi tìm hiểu.",
+"example": "We need to find out the main cause of traffic jams."
+},
+{
+"word": "contribution",
+"ipa": "/ˌkɒn.trɪˈbjuː.ʃən/",
+"pos": "n",
+"meaning": "sự đóng góp, sự cống hiến",
+"usage": "Danh từ chỉ tiền bạc, công sức hoặc ý tưởng đóng góp cho mục tiêu chung.",
+"example": "Thank you for your valuable contribution to the project."
+},
+{
+"word": "contribute to",
+"ipa": "/kənˈtrɪb.juːt tuː/",
+"pos": "v",
+"meaning": "đóng góp vào, góp phần",
+"usage": "Cụm động từ chỉ việc góp phần tạo nên kết quả hoặc sự thay đổi.",
+"example": "Everyone can contribute to protecting the environment."
+},
+{
+"word": "cultural exchange",
+"ipa": "/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/",
+"pos": "np",
+"meaning": "Trao đổi văn hóa",
+"usage": "Chỉ hoạt động chia sẻ truyền thống, giá trị và kiến thức giữa những người đến từ các quốc gia hoặc nền văn hóa khác nhau.",
+"example": "A cultural exchange is the best way for young people to understand other countries' values and ideas."
+},
+{
+"word": "current issues",
+"ipa": "/ˈkʌrənt ˈɪʃuːz/",
+"pos": "np",
+"meaning": "Các vấn đề thời sự, các vấn đề hiện tại",
+"usage": "Dùng để chỉ những sự việc, vấn đề quan trọng và nóng bỏng đang diễn ra và thu hút sự quan tâm lớn trong xã hội.",
+"example": "The aim of this meeting is to discuss current issues such as climate change and pollution."
+},
+{
+"word": "leadership skills",
+"ipa": "/ˈliːdəʃɪp skɪlz/",
+"pos": "np",
+"meaning": "Kỹ năng lãnh đạo",
+"usage": "Chỉ khả năng tổ chức, quản lý, định hướng và dẫn dắt người khác để cùng đạt được mục tiêu chung.",
+"example": "Communicating with people and managing teamwork well are important leadership skills."
+},
+{
+"word": "awareness",
+"ipa": "/əˈweə.nəs/",
+"pos": "n",
+"meaning": "Sự nhận thức, sự hiểu biết",
+"usage": "Dùng để chỉ kiến thức hoặc sự quan tâm về một chủ đề, tình trạng hoặc vấn đề xã hội.",
+"example": "The campaign aims to raise environmental awareness among teenagers."
+},
+{
+"word": "leadership skills",
+"ipa": "/ˈliː.də.ʃɪp skɪlz/",
+"pos": "np",
+"meaning": "Kỹ năng lãnh đạo",
+"usage": "Chỉ khả năng tổ chức, định hướng, truyền cảm hứng và quản lý người khác để đạt được mục tiêu chung.",
+"example": "Group projects help students develop essential leadership skills."
+},
+{
+"word": "problem-solving",
+"ipa": "/ˈprɒb.ləm ˌsɒl.vɪŋ/",
+"pos": "n",
+"meaning": "Giải quyết vấn đề",
+"usage": "Chỉ quá trình tìm ra giải pháp cho những khó khăn, thách thức hoặc tình huống phức tạp.",
+"example": "Problem-solving is a crucial skill in the modern workplace."
+},
+{
+"word": "eye-opening",
+"ipa": "/ˈaɪ ˌəʊ.pən.ɪŋ/",
+"pos": "adj",
+"meaning": "Mở mang tầm mắt, làm sáng tỏ",
+"usage": "Miêu tả một trải nghiệm hoặc thông tin rất thú vị, bất ngờ, giúp người học hiểu biết thêm nhiều điều mới lạ.",
+"example": "The trip to the rural village was an eye-opening experience for me."
+},
+{
+"word": "gender equality",
+"ipa": "/ˈdʒen.dər iˈkwɒl.ə.ti/",
+"pos": "np",
+"meaning": "Bình đẳng giới",
+"usage": "Chỉ việc nam giới, nữ giới và các giới khác được đối xử công bằng, có quyền lợi và cơ hội ngang nhau.",
+"example": "Promoting gender equality is essential for sustainable development."
+},
+{
+"word": "representative",
+"ipa": "/ˌrep.rɪˈzen.tə.tɪv/",
+"pos": "n",
+"meaning": "Người đại diện",
+"usage": "Chỉ người được chọn hoặc ủy quyền để nói chuyện, hành động thay mặt cho một nhóm người hoặc tổ chức.",
+"example": "She was chosen as a student representative for the conference."
+},
+{
+"word": "live-streamed",
+"ipa": "/ˈlaɪv.striːmd/",
+"pos": "v",
+"meaning": "Được phát trực tiếp trên mạng Internet",
+"usage": "Chỉ sự kiện hoặc chương trình được truyền tải hình ảnh và âm thanh trực tiếp qua internet theo thời gian thực.",
+"example": "The workshop was live-streamed so that international students could join."
+},
+{
+"word": "welcome event",
+"ipa": "/ˈwel.kəm ɪˈvent/",
+"pos": "n",
+"meaning": "Sự kiện chào mừng, buổi đón tiếp",
+"usage": "Chương trình hoặc buổi gặp mặt được tổ chức để chào đón khách mời, thành viên mới, sinh viên quốc tế hoặc đoàn tham quan đến một địa điểm hay tổ chức.",
+"example": "Student volunteers are preparing a welcome event for the visiting group."
+},
+{
+"word": "foreign students",
+"ipa": "/ˈfɒr.ən ˈstjuː.dənts/",
+"pos": "n",
+"meaning": "Học sinh nước ngoài, sinh viên quốc tế",
+"usage": "Những người học đến từ một quốc gia khác để du học, tham gia chương trình trao đổi hoặc tham quan học tập tại nước sở tại.",
+"example": "Foreign students can learn about local traditions through homestays."
+},
+{
+"word": "opportunity",
+"ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+"pos": "n",
+"meaning": "Cơ hội, dịp may",
+"usage": "Thời điểm hoặc hoàn cảnh thuận lợi để làm điều gì đó có ích, phát triển bản thân, kết nối hoặc đạt được mục tiêu.",
+"example": "This programme gives students a great opportunity to practice English."
+},
+{
+"word": "local communities",
+"ipa": "/ˈləʊ.kəl kəˈmjuː.nə.tiz/",
+"pos": "n",
+"meaning": "Các cộng đồng địa phương",
+"usage": "Nhóm cư dân sinh sống cùng nhau tại một khu vực, xã, phường hoặc vùng miền cụ thể, gắn kết qua đời sống chung và các vấn đề địa phương.",
+"example": "The project aims to support local communities with clean water."
+},
+{
+"word": "call on",
+"ipa": "/kɔːl ɒn/",
+"pos": "v",
+"meaning": "Kêu gọi, đề nghị, nhờ cậy",
+"usage": "Trong ngữ cảnh thảo luận, vận động hoặc tổ chức hoạt động, thường mang nghĩa kêu gọi hoặc đề nghị ai đó tham gia, đóng góp ý kiến hay hành động.",
+"example": "The organizers called on students to share creative ideas for the festival."
+},
+{
+"word": "region",
+"ipa": "/ˈriː.dʒən/",
+"pos": "n",
+"meaning": "Khu vực",
+"usage": "Dùng để chỉ một vùng địa lý, khu vực hành chính hoặc một nhóm quốc gia có chung đặc điểm văn hóa, kinh tế, chính trị.",
+"example": "Youth from different countries in the region gathered for the summit."
+},
+{
+"word": "ability",
+"ipa": "/əˈbɪl.ə.ti/",
+"pos": "n",
+"meaning": "Khả năng",
+"usage": "Dùng để chỉ năng lực, kỹ năng hoặc phẩm chất giúp một người có thể làm tốt một việc gì đó.",
+"example": "She has the ability to adapt quickly to new environments."
+},
+{
+"word": "reach a goal",
+"ipa": "/riːtʃ ə ɡəʊl/",
+"pos": "v",
+"meaning": "Đạt được mục tiêu",
+"usage": "Cụm động từ dùng khi hoàn thành mục đích hoặc kết quả mong muốn sau một quá trình nỗ lực.",
+"example": "With hard work and teamwork, our club can reach its goal."
+},
+{
+"word": "common",
+"ipa": "/ˈkɒm.ən/",
+"pos": "adj",
+"meaning": "Chung / Phổ biến",
+"usage": "Dùng để chỉ điều gì đó được chia sẻ bởi nhiều người/nhiều nơi hoặc xảy ra thường xuyên, phổ biến.",
+"example": "Protecting the environment is a common concern among ASEAN nations."
+},
+{
+"word": "have ... in common",
+"ipa": "/hæv ... ɪn ˈkɒm.ən/",
+"pos": "v",
+"meaning": "Có ... chung",
+"usage": "Cụm động từ dùng để diễn tả hai hay nhiều người/vật có chung sở thích, đặc điểm hoặc vấn đề.",
+"example": "The two exchange students found they had many interests in common."
+},
+{
+"word": "relation",
+"ipa": "/rɪˈleɪ.ʃən/",
+"pos": "n",
+"meaning": "Mối quan hệ",
+"usage": "Dùng để chỉ sự liên kết hoặc mối quan hệ giữa người với người, các nhóm hoặc các quốc gia.",
+"example": "The event helps strengthen friendly relations between member countries."
+},
+{
+"word": "represent",
+"ipa": "/ˌrep.rɪˈzent/",
+"pos": "v",
+"meaning": "Đại diện",
+"usage": "Dùng khi một cá nhân, nhóm hoặc biểu tượng thay mặt hoặc đứng ra nói/hành động cho một tập thể.",
+"example": "Five students were selected to represent our school at the forum."
+},
+{
+"word": "representative",
+"ipa": "/ˌrep.rɪˈzen.tə.tɪv/",
+"pos": "n",
+"meaning": "Người đại diện",
+"usage": "Dùng để chỉ người được cử ra hoặc được bầu để thay mặt cho một nhóm người, tổ chức hay quốc gia.",
+"example": "Each country sent a young representative to speak at the conference."
+},
+{
+"word": "equality",
+"ipa": "/iˈkwɒl.ə.ti/",
+"pos": "n",
+"meaning": "Sự bình đẳng",
+"usage": "Dùng trong ngữ cảnh xã hội, giáo dục và việc làm để chỉ trạng thái mọi người có quyền lợi, cơ hội và sự đối xử ngang nhau.",
+"example": "Education plays a key role in promoting equality in society."
+},
+{
+"word": "equal to",
+"ipa": "/ˈiː.kwəl tuː/",
+"pos": "adj",
+"meaning": "Bình đẳng với",
+"usage": "Cụm tính từ dùng để so sánh sự ngang bằng về quyền lợi, cơ hội, giá trị hoặc năng lực giữa các đối tượng.",
+"example": "Every citizen should have opportunities equal to those of others."
+},
+{
+"word": "raise awareness",
+"ipa": "/reɪz əˈweə.nəs/",
+"pos": "v",
+"meaning": "Nâng cao nhận thức về",
+"usage": "Cụm động từ phổ biến trong các chiến dịch cộng đồng, giáo dục nhằm làm cho mọi người hiểu và quan tâm hơn đến một vấn đề.",
+"example": "The workshop aims to raise awareness of climate change among youth."
+},
+{
+"word": "be aware of",
+"ipa": "/biː əˈweə ɒv/",
+"pos": "adj",
+"meaning": "Nhận thức về",
+"usage": "Cụm tính từ dùng khi ai đó biết, hiểu hoặc nhận ra một vấn đề, tình huống hay trách nhiệm nào đó.",
+"example": "Young people should be aware of cultural differences when traveling."
+},
+{
+"word": "variety",
+"ipa": "/vəˈraɪ.ə.ti/",
+"pos": "n",
+"meaning": "Sự đa dạng",
+"usage": "Dùng để chỉ tập hợp nhiều loại khác nhau hoặc sự phong phú, đa dạng của các yếu tố, hoạt động, lựa chọn.",
+"example": "The festival offers a wide variety of traditional music and food."
+},
+{
+"word": "diversity",
+"ipa": "/daɪˈvɜː.sə.ti/",
+"pos": "n",
+"meaning": "Sự đa dạng",
+"usage": "Thường dùng trong ngữ cảnh văn hóa, sinh học hoặc xã hội để nhấn mạnh sự phong phú của nhiều nền văn hóa, quan điểm hay thành phần khác nhau.",
+"example": "Cultural diversity makes the ASEAN community richer and more dynamic."
+},
+{
+"word": "vary",
+"ipa": "/ˈveə.ri/",
+"pos": "v",
+"meaning": "Biến đổi / Thay đổi",
+"usage": "Dùng để chỉ sự khác nhau hoặc thay đổi tùy theo điều kiện, hoàn cảnh, thời gian hay đối tượng.",
+"example": "Volunteer activities vary depending on the needs of each community."
+},
+{
+"word": "various",
+"ipa": "/ˈveə.ri.əs/",
+"pos": "adj",
+"meaning": "Đa dạng",
+"usage": "Tính từ đứng trước danh từ số nhiều để chỉ nhiều loại khác nhau, phong phú.",
+"example": "Students took part in various volunteer projects last summer."
+},
+{
+"word": "participation",
+"ipa": "/pɑːˌtɪs.ɪˈpeɪ.ʃən/",
+"pos": "n",
+"meaning": "Sự tham gia",
+"usage": "Dùng để chỉ việc tham gia, góp mặt hoặc đóng góp vào một hoạt động, chương trình hay cuộc thảo luận.",
+"example": "Youth participation is vital to building a sustainable community."
+},
+{
+"word": "look for",
+"ipa": "/lʊk fɔːr/",
+"pos": "v",
+"meaning": "Tìm kiếm",
+"usage": "Cụm động từ thông dụng dùng khi cố gắng tìm thấy ai đó, cái gì đó hoặc tìm kiếm cơ hội, thông tin.",
+"example": "The organizers are looking for passionate volunteers for the event."
+},
+{
+"word": "bring ... together",
+"ipa": "/brɪŋ ... təˈɡeð.ər/",
+"pos": "v",
+"meaning": "Mang ... lại với nhau",
+"usage": "Cụm động từ dùng để diễn tả việc gắn kết, quy tụ nhiều người hoặc nhóm khác nhau lại cùng chung một hoạt động hay mục tiêu.",
+"example": "Cultural festivals bring young people from different countries together."
+},
+{
+"word": "jouney",
+"ipa": "/ˈdʒɜː.ni/",
+"pos": "n",
+"meaning": "Hành trình",
+"usage": "Dùng để chỉ chuyến đi hoặc quá trình trải nghiệm, học hỏi và trưởng thành qua thời gian (giữ nguyên chính tả 'jouney' theo bản nhập của người dùng; chuẩn chính tả tiếng Anh là 'journey').",
+"example": "Volunteering abroad was an unforgettable jouney of personal growth."
+},
+{
+"word": "take place",
+"ipa": "/teɪk pleɪs/",
+"pos": "v",
+"meaning": "Diễn ra",
+"usage": "Cụm động từ dùng để nói về một sự kiện, cuộc họp, lễ hội hoặc hoạt động được tổ chức và xảy ra.",
+"example": "The youth exchange camp will take place next month in Da Nang."
+},
+{
+"word": "disabled",
+"ipa": "/dɪsˈeɪ.bəld/",
+"pos": "adj",
+"meaning": "Khuyết tật",
+"usage": "Tính từ dùng để chỉ người có khiếm khuyết về thể chất, giác quan hoặc trí tuệ ảnh hưởng đến sinh hoạt hay vận động.",
+"example": "The new community center has ramps to support disabled visitors."
+},
+{
+"word": "disability",
+"ipa": "/ˌdɪs.əˈbɪl.ə.ti/",
+"pos": "n",
+"meaning": "Sự khuyết tật",
+"usage": "Danh từ chỉ tình trạng suy giảm hoặc hạn chế về thể chất, tinh thần hay giác quan.",
+"example": "The program provides equal learning opportunities for children with a disability."
+}
+]
