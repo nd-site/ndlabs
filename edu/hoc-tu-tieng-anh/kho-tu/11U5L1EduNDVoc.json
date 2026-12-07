@@ -1,0 +1,211 @@
+[
+  {
+    "word": "global warming",
+    "en": "global warming",
+    "ipa": "/ˈɡloʊ.bəl ˈwɔːr.mɪŋ/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Sự nóng lên toàn cầu",
+    "vi": "Sự nóng lên toàn cầu",
+    "usage": "Dùng trong ngữ cảnh khoa học môi trường để chỉ sự gia tăng nhiệt độ trung bình của Trái Đất do lượng khí nhà kính tích tụ.",
+    "example": "Global warming refers to the increase in the earth's temperature because of certain gases in the atmosphere."
+  },
+  {
+    "word": "consequences",
+    "en": "consequences",
+    "ipa": "/ˈkɑːn.sə.kwən.səz/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Hậu quả, kết quả (thường là tiêu cực)",
+    "vi": "Hậu quả, kết quả (thường là tiêu cực)",
+    "usage": "Dùng để nói về các tác động hoặc kết quả nặng nề, bất lợi do một hành động hay hiện tượng gây ra.",
+    "example": "Each year, the consequences of global warming become more serious."
+  },
+  {
+    "word": "atmosphere",
+    "en": "atmosphere",
+    "ipa": "/ˈæt.məs.fɪr/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Khí quyển",
+    "vi": "Khí quyển",
+    "usage": "Dùng trong địa lý và khoa học môi trường để chỉ lớp khí bao quanh Trái Đất hoặc các hành tinh khác.",
+    "example": "Fossil fuels release large amounts of carbon dioxide into the atmosphere."
+  },
+  {
+    "word": "fossil fuels",
+    "en": "fossil fuels",
+    "ipa": "/ˈfɑː.səl ˌfjuː.əlz/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Nhiên liệu hóa thạch",
+    "vi": "Nhiên liệu hóa thạch",
+    "usage": "Dùng để chỉ các nguồn năng lượng hình thành từ xác sinh vật cổ đại như than đá, dầu mỏ và khí tự nhiên.",
+    "example": "Burnt for energy, fossil fuels release large amounts of carbon dioxide into the atmosphere."
+  },
+  {
+    "word": "carbon dioxide",
+    "en": "carbon dioxide",
+    "ipa": "/ˌkɑːr.bən daɪˈɑːk.saɪd/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Khí cacbonic (CO2)",
+    "vi": "Khí cacbonic (CO2)",
+    "usage": "Dùng trong khoa học và đời sống để chỉ loại khí sinh ra khi đốt cháy nhiên liệu chứa cacbon hoặc qua hô hấp.",
+    "example": "Deforestation leads to more carbon dioxide in the air."
+  },
+  {
+    "word": "greenhouse",
+    "en": "greenhouse",
+    "ipa": "/ˈɡriːn.haʊs/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Nhà kính",
+    "vi": "Nhà kính",
+    "usage": "Dùng cho công trình kính trồng cây giữ nhiệt hoặc làm hình ảnh so sánh khi giải thích cơ chế giữ nhiệt của Trái Đất.",
+    "example": "Greenhouse gases act like the glass in a greenhouse."
+  },
+  {
+    "word": "trap",
+    "en": "trap",
+    "ipa": "/træp/",
+    "pos": "v",
+    "type": "v",
+    "meaning": "Giữ lại, bẫy, chặn lại",
+    "vi": "Giữ lại, bẫy, chặn lại",
+    "usage": "Dùng khi diễn tả việc giữ một vật chất, khí hoặc nhiệt lượng lại không cho thoát ra ngoài.",
+    "example": "Trapping too much of the sun's heat, greenhouse gases stop it from escaping back into space."
+  },
+  {
+    "word": "escape",
+    "en": "escape",
+    "ipa": "/ɪˈskeɪp/",
+    "pos": "v",
+    "type": "v",
+    "meaning": "Thoát ra, thoát khỏi",
+    "vi": "Thoát ra, thoát khỏi",
+    "usage": "Dùng khi nói về việc khí, nhiệt lượng hoặc một vật thể di chuyển ra khỏi không gian kín hay giới hạn.",
+    "example": "Greenhouse gases stop the sun's heat from escaping back into space."
+  },
+  {
+    "word": "greenhouse gases",
+    "en": "greenhouse gases",
+    "ipa": "/ˈɡriːn.haʊs ˌɡæs.ɪz/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Các khí nhà kính",
+    "vi": "Các khí nhà kính",
+    "usage": "Dùng để chỉ các loại khí trong khí quyển hấp thụ và giữ nhiệt bức xạ, làm Trái Đất ấm lên.",
+    "example": "Farming is a big source of greenhouse gases."
+  },
+  {
+    "word": "greenhouse effect",
+    "en": "greenhouse effect",
+    "ipa": "/ˈɡriːn.haʊs ɪˌfekt/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Hiệu ứng nhà kính",
+    "vi": "Hiệu ứng nhà kính",
+    "usage": "Thuật ngữ khoa học môi trường chỉ hiện tượng nhiệt bị giữ lại trong khí quyển làm tăng nhiệt độ bề mặt Trái Đất.",
+    "example": "The impact of heat-trapping pollutants is called the greenhouse effect."
+  },
+  {
+    "word": "rising sea levels",
+    "en": "rising sea levels",
+    "ipa": "/ˈraɪ.zɪŋ siː ˈlev.əlz/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Mực nước biển dâng cao",
+    "vi": "Mực nước biển dâng cao",
+    "usage": "Dùng khi nói về hiện tượng mực nước đại dương tăng lên do băng tan và nước giãn nở khi nhiệt độ tăng.",
+    "example": "Global warming is also linked to rising sea levels."
+  },
+  {
+    "word": "polar ice caps",
+    "en": "polar ice caps",
+    "ipa": "/ˈpoʊ.lɚ aɪs kæps/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Các chỏm băng ở cực",
+    "vi": "Các chỏm băng ở cực",
+    "usage": "Dùng trong địa lý và biến đổi khí hậu để chỉ các lớp băng dày phủ quanh vùng Bắc Cực và Nam Cực.",
+    "example": "As temperatures rise, polar ice caps melt faster."
+  },
+  {
+    "word": "melt",
+    "en": "melt",
+    "ipa": "/melt/",
+    "pos": "v",
+    "type": "v",
+    "meaning": "Tan chảy",
+    "vi": "Tan chảy",
+    "usage": "Dùng khi nói về băng, tuyết hoặc chất rắn chuyển sang thể lỏng do tác động của nhiệt độ.",
+    "example": "Black carbon speeds up ice melting in polar regions."
+  },
+  {
+    "word": "floods",
+    "en": "floods",
+    "ipa": "/flʌdz/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Lũ lụt, các trận lụt",
+    "vi": "Lũ lụt, các trận lụt",
+    "usage": "Dùng để chỉ hiện tượng nước tràn ngập các khu vực đất liền thường khô ráo.",
+    "example": "Higher sea levels can also lead to floods."
+  },
+  {
+    "word": "pollutants",
+    "en": "pollutants",
+    "ipa": "/pəˈluː.tənts/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Các chất gây ô nhiễm",
+    "vi": "Các chất gây ô nhiễm",
+    "usage": "Dùng trong môi trường để chỉ các chất thải hoặc khí độc hại làm ô nhiễm không khí, nước hay đất.",
+    "example": "Heat-trapping pollutants contribute strongly to climate change."
+  },
+  {
+    "word": "black carbon emissions",
+    "en": "black carbon emissions",
+    "ipa": "/blæk ˈkɑːr.bən iˈmɪʃ.ənz/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Khí thải muội than (cacbon đen)",
+    "vi": "Khí thải muội than (cacbon đen)",
+    "usage": "Dùng trong chủ đề môi trường và năng lượng để chỉ lượng hạt muội đen phát thải do đốt nhiên liệu hoặc sinh khối không hoàn toàn.",
+    "example": "People should reduce black carbon emissions to slow down global warming."
+  },
+  {
+    "word": "environmental impact",
+    "en": "environmental impact",
+    "ipa": "/ɪnˌvaɪ.rənˈmen.t̬əl ˈɪm.pækt/",
+    "pos": "np",
+    "type": "np",
+    "meaning": "Tác động môi trường",
+    "vi": "Tác động môi trường",
+    "usage": "Dùng để nói về ảnh hưởng tích cực hoặc tiêu cực của hoạt động sản xuất, sinh hoạt đối với môi trường tự nhiên.",
+    "example": "We need to reduce the environmental impact of farming."
+  },
+  {
+    "word": "survey",
+    "en": "survey",
+    "ipa": "/ˈsɝː.veɪ/",
+    "pos": "n",
+    "type": "n",
+    "meaning": "Cuộc khảo sát, điều tra",
+    "vi": "Cuộc khảo sát, điều tra",
+    "usage": "Dùng khi nói về hoạt động thu thập ý kiến hoặc số liệu từ một nhóm người để nghiên cứu, đánh giá.",
+    "example": "Students are carrying out a survey on local climate actions."
+  },
+  {
+    "word": "limit global warming",
+    "en": "limit global warming",
+    "ipa": "/ˈlɪm.ɪt ˈɡloʊ.bəl ˈwɔːr.mɪŋ/",
+    "pos": "vp",
+    "type": "vp",
+    "meaning": "Hạn chế sự nóng lên toàn cầu",
+    "vi": "Hạn chế sự nóng lên toàn cầu",
+    "usage": "Dùng trong thảo luận chính sách và hành động khí hậu để chỉ nỗ lực kiềm chế mức tăng nhiệt độ của Trái Đất.",
+    "example": "Local people try to limit global warming through everyday habits."
+  }
+]
