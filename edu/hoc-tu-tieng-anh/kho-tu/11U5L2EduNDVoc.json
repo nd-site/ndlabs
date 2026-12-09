@@ -1,16 +1,5 @@
 [
   {
-    "word": "global warming",
-    "en": "global warming",
-    "ipa": "/ˈɡloʊ.bəl ˈwɔːr.mɪŋ/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Sự nóng lên toàn cầu",
-    "vi": "Sự nóng lên toàn cầu",
-    "usage": "Thuật ngữ khoa học môi trường chỉ hiện tượng nhiệt độ trung bình của Trái Đất tăng lên do khí nhà kính (Global warming leads to severe climate changes and rising sea levels.)",
-    "example": "Global warming refers to the increase in the earth's temperature because of certain gases in the atmosphere."
-  },
-  {
     "word": "coal",
     "en": "coal",
     "ipa": "/koʊl/",
@@ -20,28 +9,6 @@
     "vi": "Than đá",
     "usage": "Dùng để chỉ loại đá đen nằm dưới lòng đất, được đốt cháy để tạo nhiệt hoặc sản xuất điện (Coal is a black rock found under the ground that is burnt to produce heat.)",
     "example": "Her grandpa is now suffering from ill health after many years of working in the coal industry."
-  },
-  {
-    "word": "fossil fuel",
-    "en": "fossil fuel",
-    "ipa": "/ˈfɑː.səl ˌfjuː.əl/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Nhiên liệu hóa thạch",
-    "vi": "Nhiên liệu hóa thạch",
-    "usage": "Dùng để chỉ chất liệu hình thành từ hàng triệu năm trước từ xác động vật hoặc thực vật cổ đại như than, dầu, khí đốt (The burning of fossil fuels like coal and gas increases CO2 in the atmosphere.)",
-    "example": "Burnt for energy, fossil fuels release large amounts of carbon dioxide into the atmosphere."
-  },
-  {
-    "word": "release",
-    "en": "release",
-    "ipa": "/rɪˈliːs/",
-    "pos": "v",
-    "type": "v",
-    "meaning": "Thải ra, giải phóng, làm thoát ra",
-    "vi": "Thải ra, giải phóng, làm thoát ra",
-    "usage": "Dùng khi nói về việc để một chất, khí, nhiệt lượng hoặc năng lượng thoát ra ngoài (Factories release smoke and greenhouse gases into the air.)",
-    "example": "Governments need to limit the amount of greenhouse gases that is released into the air."
   },
   {
     "word": "renewable",
@@ -66,72 +33,6 @@
     "example": "The world produces more than two billion tonnes of solid waste every year."
   },
   {
-    "word": "present participle",
-    "en": "present participle",
-    "ipa": "/ˈprez.ənt pɑːrˈtɪs.ə.pəl/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Hiện tại phân từ (dạng V-ing)",
-    "vi": "Hiện tại phân từ (dạng V-ing)",
-    "usage": "Thuật ngữ ngữ pháp chỉ dạng động từ thêm -ing mang nghĩa chủ động, dùng để tạo mệnh đề phân từ (The present participle is a verb form ending in -ing and has an active meaning.)",
-    "example": "A present participle clause can explain the reason for an action."
-  },
-  {
-    "word": "participle clause",
-    "en": "participle clause",
-    "ipa": "/ˈpɑːr.tɪ.sə.pəl klɔːz/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Mệnh đề phân từ",
-    "vi": "Mệnh đề phân từ",
-    "usage": "Thuật ngữ ngữ pháp chỉ mệnh đề rút gọn bắt đầu bằng hiện tại phân từ hoặc quá khứ phân từ, có cùng chủ ngữ với mệnh đề chính (Participle clauses help make sentences more concise.)",
-    "example": "We can form a participle clause when the participle and the main verb share the same subject."
-  },
-  {
-    "word": "subject",
-    "en": "subject",
-    "ipa": "/ˈsʌb.dʒekt/",
-    "pos": "n",
-    "type": "n",
-    "meaning": "Chủ ngữ",
-    "vi": "Chủ ngữ",
-    "usage": "Dùng trong ngữ pháp để chỉ người hoặc vật thực hiện hành động chính của câu (The participle clause and the main clause must have the same subject.)",
-    "example": "The participle and the verb in the main clause have the same subject."
-  },
-  {
-    "word": "trap",
-    "en": "trap",
-    "ipa": "/træp/",
-    "pos": "v",
-    "type": "v",
-    "meaning": "Giữ lại, bẫy, chặn lại",
-    "vi": "Giữ lại, bẫy, chặn lại",
-    "usage": "Dùng khi diễn tả việc giữ nhiệt hoặc khí lại không cho thoát ra ngoài (Greenhouse gases trap the sun's heat in the atmosphere.)",
-    "example": "Trapping too much of the sun's heat, greenhouse gases stop it from escaping back into space."
-  },
-  {
-    "word": "greenhouse gases",
-    "en": "greenhouse gases",
-    "ipa": "/ˈɡriːn.haʊs ˌɡæs.ɪz/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Các khí nhà kính",
-    "vi": "Các khí nhà kính",
-    "usage": "Dùng trong khoa học môi trường để chỉ các loại khí giữ nhiệt làm Trái Đất ấm lên (Greenhouse gases make the planet hotter and hotter.)",
-    "example": "Governments need to limit the amount of greenhouse gases released into the air."
-  },
-  {
-    "word": "escape",
-    "en": "escape",
-    "ipa": "/ɪˈskeɪp/",
-    "pos": "v",
-    "type": "v",
-    "meaning": "Thoát ra, thoát khỏi",
-    "vi": "Thoát ra, thoát khỏi",
-    "usage": "Dùng khi nói về nhiệt lượng hoặc chất khí thoát ra khỏi một không gian hay bầu khí quyển (Heat cannot easily escape back into space.)",
-    "example": "Greenhouse gases stop the sun's heat from escaping back into space."
-  },
-  {
     "word": "litter",
     "en": "litter",
     "ipa": "/ˈlɪt.ər/",
@@ -141,28 +42,6 @@
     "vi": "Rác vứt bừa bãi",
     "usage": "Dùng để chỉ rác nhỏ như vỏ chai, giấy gói bị vứt bừa bãi ở nơi công cộng (Volunteers walked along the beach to pick up litter.)",
     "example": "Walking on the beach, they picked up litter."
-  },
-  {
-    "word": "past participle",
-    "en": "past participle",
-    "ipa": "/pæst pɑːrˈtɪs.ə.pəl/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Quá khứ phân từ (V-ed / V3)",
-    "vi": "Quá khứ phân từ (V-ed / V3)",
-    "usage": "Thuật ngữ ngữ pháp chỉ dạng động từ thường kết thúc bằng -ed hoặc dạng bất quy tắc, mang nghĩa bị động (Past participles can form clauses with a passive meaning.)",
-    "example": "The past participle is a verb form usually ending in -ed."
-  },
-  {
-    "word": "passive meaning",
-    "en": "passive meaning",
-    "ipa": "/ˈpæs.ɪv ˈmiː.nɪŋ/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Nghĩa bị động",
-    "vi": "Nghĩa bị động",
-    "usage": "Thuật ngữ ngữ pháp chỉ sắc thái nghĩa khi chủ thể chịu tác động của hành động (Past participle clauses express a passive meaning.)",
-    "example": "Unlike present participles, past participles normally have a passive meaning."
   },
   {
     "word": "protest",
@@ -176,17 +55,6 @@
     "example": "Worried about climate change, many young people joined the environmental protests."
   },
   {
-    "word": "atmosphere",
-    "en": "atmosphere",
-    "ipa": "/ˈæt.məs.fɪr/",
-    "pos": "n",
-    "type": "n",
-    "meaning": "Khí quyển, bầu khí quyển",
-    "vi": "Khí quyển, bầu khí quyển",
-    "usage": "Dùng trong địa lý và môi trường để chỉ lớp không khí bao quanh Trái Đất (Burning fossil fuels increases CO2 in the atmosphere.)",
-    "example": "The burning of fossil fuels like coal and gas has led to an increase in the amount of CO2 in the atmosphere."
-  },
-  {
     "word": "heat stress",
     "en": "heat stress",
     "ipa": "/hiːt stres/",
@@ -196,28 +64,6 @@
     "vi": "Căng thẳng nhiệt, sốc nhiệt do nóng bức",
     "usage": "Thuật ngữ nông nghiệp và sinh học chỉ tình trạng cơ thể động vật hoặc con người bị ảnh hưởng xấu do nhiệt độ quá cao (Farm animals can suffer from heat stress in hot weather.)",
     "example": "Not kept cool in hot weather, farm animals can suffer from heat stress."
-  },
-  {
-    "word": "suffer from",
-    "en": "suffer from",
-    "ipa": "/ˈsʌf.ər frəm/",
-    "pos": "vp",
-    "type": "vp",
-    "meaning": "Chịu đựng, mắc phải (bệnh tật, tình trạng xấu)",
-    "vi": "Chịu đựng, mắc phải (bệnh tật, tình trạng xấu)",
-    "usage": "Cụm động từ dùng khi nói ai đó hoặc sinh vật nào đó đang chịu đựng bệnh tật, khó khăn hay tác động xấu (He suffers from health problems caused by pollution.)",
-    "example": "Her grandpa is now suffering from ill health after many years of working in the coal industry."
-  },
-  {
-    "word": "consequence",
-    "en": "consequence",
-    "ipa": "/ˈkɑːn.sə.kwens/",
-    "pos": "n",
-    "type": "n",
-    "meaning": "Hậu quả, kết quả",
-    "vi": "Hậu quả, kết quả",
-    "usage": "Dùng để chỉ kết quả hoặc hệ quả của một hành động hay hiện tượng, thường mang sắc thái tiêu cực (Deforestation has serious consequences for the environment.)",
-    "example": "Worried about the consequences of deforestation, some farmers stopped burning trees to create farmland."
   },
   {
     "word": "deforestation",
@@ -242,17 +88,6 @@
     "example": "Some farmers stopped burning trees to create farmland."
   },
   {
-    "word": "carbon dioxide",
-    "en": "carbon dioxide",
-    "ipa": "/ˌkɑːr.bən daɪˈɑːk.saɪd/",
-    "pos": "n",
-    "type": "n",
-    "meaning": "Khí cacbonic (CO2)",
-    "vi": "Khí cacbonic (CO2)",
-    "usage": "Thuật ngữ khoa học và môi trường chỉ khí nhà kính chính sinh ra từ đốt nhiên liệu hóa thạch và các hoạt động tự nhiên (Too much carbon dioxide causes air pollution.)",
-    "example": "Produced in huge amounts, carbon dioxide causes air pollution and climate change."
-  },
-  {
     "word": "huge amounts",
     "en": "huge amounts",
     "ipa": "/hjuːdʒ əˈmaʊnts/",
@@ -262,38 +97,5 @@
     "vi": "Lượng khổng lồ, rất lớn",
     "usage": "Cụm danh từ dùng để nhấn mạnh số lượng hoặc mức độ cực kỳ lớn của vật chất, khí thải hay năng lượng (Factories release huge amounts of smoke.)",
     "example": "Produced in huge amounts, carbon dioxide causes air pollution and climate change."
-  },
-  {
-    "word": "air pollution",
-    "en": "air pollution",
-    "ipa": "/ˈer pəˌluː.ʃən/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Ô nhiễm không khí",
-    "vi": "Ô nhiễm không khí",
-    "usage": "Thuật ngữ môi trường chỉ tình trạng không khí bị nhiễm các chất độc hại gây hại cho sức khỏe và môi trường (Air pollution harms both human health and ecosystems.)",
-    "example": "Produced in huge amounts, carbon dioxide causes air pollution and climate change."
-  },
-  {
-    "word": "climate change",
-    "en": "climate change",
-    "ipa": "/ˈklaɪ.mət tʃeɪndʒ/",
-    "pos": "np",
-    "type": "np",
-    "meaning": "Biến đổi khí hậu",
-    "vi": "Biến đổi khí hậu",
-    "usage": "Thuật ngữ môi trường và toàn cầu chỉ sự thay đổi dài hạn về nhiệt độ và các hình thái thời tiết trên Trái Đất (Climate change affects weather patterns worldwide.)",
-    "example": "Produced in huge amounts, carbon dioxide causes air pollution and climate change."
-  },
-  {
-    "word": "impact",
-    "en": "impact",
-    "ipa": "/ˈɪm.pækt/",
-    "pos": "n",
-    "type": "n",
-    "meaning": "Tác động, ảnh hưởng",
-    "vi": "Tác động, ảnh hưởng",
-    "usage": "Dùng để chỉ ảnh hưởng mạnh mẽ của một yếu tố hay hành động đối với người khác hoặc môi trường (We should learn about the impact of global warming.)",
-    "example": "Learning about the impact of global warming, we decided to save more energy."
   }
 ]
