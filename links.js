@@ -327,4 +327,17 @@ const ndLinks = [
         iconTextColor: "#FFFFFF",
         newTab: true
     },
+
+    {
+        title: "Phần thi nói Tiếng Anh HKI - Châu Nhật Đăng - 11A4 - THPT Lộc An (.docx)",
+        description: "Phần thi nói Tiếng Anh HKI - Châu Nhật Đăng - 11A4 - THPT Lộc An (File Word - .docx)",
+        url: "/ndlabs/edu/tienganh/Phần thi nói Tiếng Anh HKI - Châu Nhật Đăng - 11A4 - THPT Lộc An.docx",
+        image: "https://ndsite.web.app/assets/images/logo.png",
+        color: "#EEF7ED",
+        textColor: "#0075F1",
+        mutedColor: "#668096",
+        iconColor: "#0075F1",
+        iconTextColor: "#FFFFFF",
+        newTab: true
+    }
 ];
